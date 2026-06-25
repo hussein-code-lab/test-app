@@ -12,11 +12,11 @@
 
 # ********** Nested Loop ********** #
 
-rows = int(input("Enter Rows Number: "))
-columns = int(input("Enter Columns Number: "))
-symbol = input("Enter Symbol to use: ")
+# rows = int(input("Enter Rows Number: "))
+# columns = int(input("Enter Columns Number: "))
+# symbol = input("Enter Symbol to use: ")
 
-for r in range(rows):
-    for c in range(columns):
-        print(symbol, end="")
-    print()
+# for r in range(rows):
+#     for c in range(columns):
+#         print(symbol, end="")
+#     print()
